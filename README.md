@@ -1,5 +1,7 @@
 # harbor-kosa8
 
+**[kosa8](https://kosa8.com): Zero Trust cybersecurity infrastructure for AI agents.** Every agent sealed in its own microVM. Every action verified and recorded.
+
 A [kosa8 Cloud](https://kosa8.com) environment for [Harbor](https://github.com/harbor-framework/harbor), the framework that runs Terminal-Bench and other agent benchmarks. Harbor loads it as a custom environment through an import path, so no change to Harbor is needed.
 
 Each trial gets its own kosa8 Cloud sandbox, created when the trial starts and deleted when it ends.
