@@ -18,6 +18,8 @@ uv add harbor harbor-kosa8
 
 Create an API key in the kosa8 Cloud dashboard and export it:
 
+No key yet? Sign up at https://app.kosa8.com/signup?utm_source=harbor-kosa8 and pick a plan (from $1 a month, see https://kosa8.com/pricing/).
+
 ```bash
 export KOSA8_API_KEY=k8c_live_...
 ```
